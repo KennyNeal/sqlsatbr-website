@@ -21,7 +21,7 @@ hugo --minify             # production build (matches the CI build), outputs to 
 ```
 
 > **Current hosting note:** the site is temporarily published at
-> `https://kennyneal.github.io/sqlsatbr-website/` for preview, so `baseURL` in
+> `https://brusergroups.github.io/sqlsatbr-website/` for preview, so `baseURL` in
 > `hugo.yaml` and local preview URLs carry the `/sqlsatbr-website/` path prefix. When
 > cutting over to the live domain, restore `static/CNAME` (`www.dayofdatabr.org`) and
 > set `baseURL: https://www.dayofdatabr.org/` in `hugo.yaml`.
