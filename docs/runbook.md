@@ -13,7 +13,7 @@ merged to `main`. To preview locally first, install [Hugo](https://gohugo.io/ins
 and run `hugo server`.
 
 > **Current hosting note:** the site is temporarily published to
-> <https://kennyneal.github.io/sqlsatbr-website/> for preview. `static/CNAME` has been
+> <https://brusergroups.github.io/sqlsatbr-website/> for preview. `static/CNAME` has been
 > removed and `baseURL` in `hugo.yaml` points at the github.io path. When you cut over to
 > the live domain, restore `static/CNAME` (`www.dayofdatabr.org`) and set
 > `baseURL: https://www.dayofdatabr.org/`. Because the dev server honors that base path,

@@ -1,7 +1,7 @@
 const ALLOWED_ORIGINS = new Set([
   "https://www.dayofdatabr.org",
   "https://dayofdatabr.org",
-  "https://kennyneal.github.io",
+  "https://brusergroups.github.io",
   "http://localhost:1313",
 ]);
 
